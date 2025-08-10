@@ -3,13 +3,19 @@ import { eachDayOfInterval, endOfMonth, startOfMonth, format, isToday, isSameDay
 import { DroppableCell } from './DroppableCell';
 import { DraggableTask } from './DraggableTask';
 import styles from './CalendarGrid.module.css';
-
 interface Task {
   id: string;
   name: string;
-  category: string;
+  category: 'To Do' | 'In Progress' | 'Review' | 'Completed';
   startDate: Date;
   endDate: Date;
+}
+interface CalendarGrid {
+  tasks: Task[];
+  onDayMouseDown: (day: Date) => void;
+  onDayMouseUp: (day: Date) => void;
+  onDayMouseEnter: (day: Date) => void;
+  onTaskEdit: (task: Task) => void;
 }
 
 interface CalendarGridProps {
