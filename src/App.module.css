@@ -1,0 +1,55 @@
+.appContainer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.sidebar {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+}
+
+.calendarContainer {
+  flex-grow: 1;
+}
+
+.filterHeader {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.filterSection {
+  margin-bottom: 1rem;
+}
+
+.filterSubHeader {
+  font-weight: 600;
+}
+
+.filterLabel {
+  display: block;
+}
+
+.filterCheckbox,
+.filterRadio {
+  margin-right: 0.5rem;
+}
+
+
+@media (min-width: 768px) {
+  .appContainer {
+    flex-direction: row;
+  }
+  
+  .sidebar {
+    width: 20rem; 
+    border-right: 1px solid #e5e7eb;
+    border-bottom: none;
+  }
+
+  .calendarContainer {
+    flex-grow: 1;
+  }
+}

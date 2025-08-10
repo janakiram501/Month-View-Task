@@ -1,0 +1,22 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.25rem; 
+  padding: 1rem;
+  background-color: #f3f4f6; 
+}
+
+.dayHeader {
+  text-align: center;
+  font-weight: 700; 
+  color: #4b5563; 
+}
+
+.dayNumber {
+  font-size: 0.875rem; 
+  font-weight: 600; 
+}
+
+.isToday {
+  color: #2563eb; 
+}
